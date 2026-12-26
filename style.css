@@ -1,0 +1,27 @@
+.Nome{
+    color: blue;
+    font-weight: bold;
+}
+
+h1{
+    text-align: center;
+}
+
+
+.Div-Conta{
+    box-sizing: border-box;
+    border: 3px solid black;
+}
+
+.Div-Tabela{
+    box-sizing: border-box;
+    border: 3px solid black;
+}
+
+.Span-Level{
+    display: inline-block;
+    justify-content: space-between;
+    font-weight: 800;
+    color: red;
+    font-size: 21px;
+}
